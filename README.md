@@ -7,7 +7,7 @@ Análise descritiva das fases de sucesso no mercado brasileiro, comparando a ép
 **Disciplina:** Análise de Dados e Boas Práticas (MVP)
 **Versão:** 18/12/2026
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/agathajuliao-source/mvp-sucesso-musical-brasil/blob/main/analise_hot_streak_br.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Uz9G6HM_HT5WsrpyjofGBnor9KaScoOC?usp=sharing)
 
 ## O que o trabalho responde
 
