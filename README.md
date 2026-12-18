@@ -48,4 +48,4 @@ Python 3 com pandas, numpy, matplotlib e seaborn. O Google Colab já traz esses 
 
 ## Uso de IA
 
-A declaração está na seção 8 do notebook. O Gemini ajudou a escolher o recorte. O Grok, no Cursor, ajudou a montar o código e a revisar o texto. A execução e a responsabilidade pelo texto são da autora.
+A declaração está na seção 8 do notebook. O Gemini ajudou a escolher o recorte. O Grok, no Cursor, ajudou a montar o código e a revisar o texto. A execução e a responsabilidade pelo texto são de minha autoria.
