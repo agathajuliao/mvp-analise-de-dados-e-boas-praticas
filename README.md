@@ -12,7 +12,7 @@ Análise descritiva das fases de sucesso no mercado brasileiro, comparando a ép
 ## O que o trabalho responde
 
 - **H1.** A fase típica na época do disco dura 24 meses. No Spotify, dura 2,8 meses, cerca de 8,7 vezes menos.
-- **H2.** Poucos artistas não concentram uma fatia maior do tempo no Spotify. Os 10% com mais meses ficam com 19,8% do tempo digital e 22,5% do tempo da época do disco.
+- **H2.** No Spotify, os artistas com mais tempo não ficam com uma fatia maior do que na época do disco. Os 10% com mais meses ficam com 19,8% do tempo digital e 22,5% do tempo da época do disco.
 
 O recorte é o sucesso no mercado brasileiro, não a nacionalidade do artista. Não há modelo de aprendizado de máquina.
 
@@ -21,15 +21,13 @@ O recorte é o sucesso no mercado brasileiro, não a nacionalidade do artista. N
 1. Clique no selo **Abrir no Colab**.
 2. Entre com a conta Google, se o Colab pedir.
 3. No menu, **Ambiente de execução** e depois **Executar tudo**.
-4. A célula de carga lê os dois CSV pela URL raw deste repositório. As duas linhas de MD5 devem aparecer como `True`.
-
-Não é preciso baixar o zip do Zenodo nem enviar arquivo para o Colab. Se a URL do GitHub falhar, a mesma célula busca os arquivos no zip público do Zenodo.
+4. A célula de carga usa os dois CSV desta pasta, se estiverem ao lado do notebook. No Colab, baixa o zip público do Zenodo. As duas linhas de MD5 devem aparecer como `True`.
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 |---|---|
-| `analise_hot_streak_br.ipynb` | Notebook do trabalho |
+| `analise_disco_streaming.ipynb` | Notebook do trabalho, com as saídas gravadas |
 | `digital_artist_hot_streak_summary.csv` | 599 fases de sucesso no Spotify |
 | `physical_artist_hot_streak_summary.csv` | 772 fases de sucesso na época do disco |
 | `README.md` | Este arquivo |
@@ -48,4 +46,4 @@ Python 3 com pandas, numpy, matplotlib e seaborn. O Google Colab já traz esses 
 
 ## Uso de IA
 
-A declaração está na seção 8 do notebook. O Gemini ajudou a escolher o recorte. O Grok, no Cursor, ajudou a montar o código e a revisar o texto. A execução e a responsabilidade pelo texto são de minha autoria.
+A declaração está na seção 8 do notebook. Utilizei o Gemini para revisar a grafia do texto, e o Grok, no Cursor, para auxiliar e revisar o código em Python. A execução do código, a conferência dos resultados e a responsabilidade pelas interpretações são de minha autoria.
